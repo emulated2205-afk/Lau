@@ -5,7 +5,7 @@ bueno esto es una muestra de lo bien que me caes y de agradecimiento por todo lo
 
 deseo que este nuevo año te traiga muchas risas, calma, sueños cumplidos y gente que te quiera bonito. gracias por ser como eres.
 
-¡feliz cumpleaños atrasado, lau!`;
+feliz cumple, lau (lord faquard)! te quiero mil millones`;
 const FIRMA = "con mucho cariño, samu";
 
 const $ = (s) => document.querySelector(s);
