@@ -1,7 +1,7 @@
 // ✏️ Personaliza aqui tu mensaje y tu nombre
-const MENSAJE = `el sabado fue tu cumpleaños y se me paso la fecha. perdoname, de verdad. 🥺
+const MENSAJE = `el sabado fue tu cumple y por hacer esta vaina se me fue mucho tiempo jaja. 🥺
 
-se me pudo pasar el dia, pero no se me pasa lo importante que eres para mi.
+bueno esto es una muestra de lo bien que me caes y de agradecimiento por todo lo que me ayudaste, se me paso el regalo el sabado pero no se me pasa lo importante que eres para i.
 
 deseo que este nuevo año te traiga muchas risas, calma, sueños cumplidos y gente que te quiera bonito. gracias por ser como eres.
 
