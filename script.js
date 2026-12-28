@@ -135,7 +135,7 @@ $("#archivo").addEventListener("change", (e) => {
 // la foto voladora: aparece en cualquier momento
 function volar() {
   const foto = new Image();
-  foto.src = "assets/volador.jpeg";
+  foto.src = "volador.jpeg";
   foto.alt = "";
   foto.className = "volador";
   foto.addEventListener("animationend", () => {
